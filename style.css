@@ -1,0 +1,31 @@
+*{box-sizing:border-box}:root{--blue:#1649bd;--ink:#15191f;--muted:#626975;--paper:#f3f4f6}
+html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+.page{width:min(1120px,calc(100% - 48px));margin:auto;padding:58px 0 28px}.intro{text-align:center;max-width:790px;margin:0 auto 42px}
+.eyebrow{font-size:12px;letter-spacing:1.6px;font-weight:600;margin:0 0 24px;color:#343a44}
+.intro h1{color:var(--blue);font-size:clamp(42px,6vw,62px);line-height:1;margin:0 0 18px;font-weight:800}
+.intro-copy{font-size:14px;line-height:1.9;color:#3e444d;margin:auto;max-width:730px}
+.profile-grid{display:grid;grid-template-columns:1fr 1.16fr;gap:36px;align-items:stretch}
+.feature-card{background:#1047c6;color:white;min-height:550px;padding:42px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 12px 28px #10285a1f}
+.photo-wrap{width:172px;height:172px;border-radius:50%;overflow:hidden;background:white;border:7px solid #ffffffeb;margin-bottom:22px}.photo-wrap img{width:100%;height:100%;object-fit:cover}
+.feature-card h2{font-size:clamp(25px,3vw,34px);line-height:1.35;font-weight:500;margin:0 0 12px}.feature-card p{font-size:14px;color:#ffffffd6;margin:0 0 26px}
+.outline-button,.contact-button{color:white;border:1px solid #ffffffcc;padding:14px 28px;text-decoration:none;font-size:11px;letter-spacing:1.2px;transition:.2s}
+.outline-button:hover,.contact-button:hover{background:white;color:var(--blue)}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.service-card{background:white;min-height:264px;padding:34px 30px 28px;box-shadow:0 7px 22px #19233714;border-bottom:7px solid var(--accent)}
+.orange{--accent:#e6a329;--icon:#bd8734}.teal{--accent:#21b9b5;--icon:#4abbb5}.blue{--accent:#1649bd;--icon:#2471c5}.yellow{--accent:#e4cf32;--icon:#c8b62b}
+.service-icon{color:var(--icon);font-size:43px;line-height:1;height:58px;margin-bottom:14px}.code-icon{font-size:28px;font-weight:700;padding-top:8px}
+.service-card h3{font-size:21px;line-height:1.2;font-weight:500;margin:0 0 12px}.service-card p{font-size:12px;color:var(--muted);line-height:1.6;min-height:38px;margin:0 0 12px}
+.service-card a{color:#171b22;font-size:10px;letter-spacing:.8px;text-decoration:none;border-bottom:1px solid;padding-bottom:3px}
+.below-section{padding:82px 0 8px;max-width:850px;margin:auto;text-align:center}.below-section .eyebrow,.contact-section .eyebrow{margin-bottom:14px;color:var(--blue)}
+.below-section h2,.contact-section h2{font-size:clamp(27px,4vw,38px);margin:0 0 18px}.below-section>p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.9}
+.skill-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:25px}.skill-list span{background:white;padding:12px 18px;font-size:12px;box-shadow:0 4px 14px #0000000a}
+.note{font-size:12px!important}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;text-align:left}
+.project-card{background:white;padding:14px 14px 20px;box-shadow:0 5px 18px #0000000d}
+.project-art{height:150px;display:grid;place-items:center;font-size:42px;font-weight:800;color:#ffffffeb}
+.project-art img{width:250px; height:150px;}
+.art-one{background:linear-gradient(135deg,#1749bd,#7ea5f0)}.art-two{background:linear-gradient(135deg,#b8a08a,#ead9c7)}.art-three{background:linear-gradient(135deg,#283a4c,#66a5a2)}
+.project-card h3{font-size:15px;margin:16px 0 7px}.project-card p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+.contact-section{margin-top:82px;padding:58px 20px;background:#1047c6;color:white;text-align:center}.contact-section .eyebrow{color:#ffffffcc}
+.contact-section h2{margin-bottom:10px}.contact-section p:not(.eyebrow){color:#ffffffd6;font-size:14px;margin-bottom:25px}
+footer{text-align:center;padding-top:28px;color:#777e89;font-size:11px}
+@media(max-width:760px){.page{width:min(100% - 30px,560px);padding-top:42px}.profile-grid{grid-template-columns:1fr;gap:20px}.feature-card{min-height:480px}.services-grid{gap:14px}.service-card{min-height:245px;padding:25px 20px 22px}.project-grid{grid-template-columns:1fr}.project-art{height:180px}}
+@media(max-width:420px){.services-grid{grid-template-columns:1fr}.service-card{min-height:215px}}
